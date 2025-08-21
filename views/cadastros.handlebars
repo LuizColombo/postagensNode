@@ -1,0 +1,30 @@
+<form action="/add" method="post" class="container mt-4 p-4 border rounded shadow-sm bg-light">
+  <h2 class="mb-4">Cadastrar Postagem</h2>
+
+  <!-- Campo Título -->
+  <div class="mb-3">
+    <label for="titulo" class="form-label">Título</label>
+    <input 
+      type="text" 
+      id="titulo" 
+      name="titulo" 
+      class="form-control" 
+      placeholder="Digite o título do livro" 
+      required>
+  </div>
+
+  <!-- Campo Conteúdo -->
+  <div class="mb-3">
+    <label for="conteudo" class="form-label">Conteúdo</label>
+    <textarea 
+      id="conteudo" 
+      name="conteudo" 
+      class="form-control" 
+      rows="4" 
+      placeholder="Digite o conteúdo do livro" 
+      required></textarea>
+  </div>
+
+  <!-- Botão -->
+  <button type="submit" class="btn btn-primary">Cadastrar Postagem</button>
+</form>

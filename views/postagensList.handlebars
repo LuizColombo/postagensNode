@@ -1,0 +1,19 @@
+<div class="container mt-4">
+  <h2 class="text-center mb-4 text-primary">📚 Postagens Cadastradas</h2>
+
+  <div class="row">
+    {{#each posts}}
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card shadow-sm h-100 border-0">
+          <div class="card-body">
+            <h5 class="card-title text-dark fw-bold">{{titulo}}</h5>
+            <p class="card-text text-muted">{{conteudo}}</p>
+          </div>
+          <div class="card-footer bg-transparent border-0 text-end">
+            <a href="/deletar/{{id}}" class="btn btn-sm btn-outline-danger">Excluir</a>
+          </div>
+        </div>
+      </div>
+    {{/each}}
+  </div>
+</div>
